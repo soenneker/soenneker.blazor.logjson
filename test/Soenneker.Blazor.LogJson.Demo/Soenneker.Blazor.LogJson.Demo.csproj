@@ -12,7 +12,7 @@
 
     <ItemGroup>
 <PackageReference Include="Microsoft.AspNetCore.Components.Gateway" Version="11.0.1" PrivateAssets="all" />
-        <PackageReference Include="Soenneker.Quark.Gen.Lucide" Version="11.0.372">
+        <PackageReference Include="Soenneker.Quark.Gen.Lucide" Version="11.0.373">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
@@ -23,7 +23,7 @@
         <PackageReference Include="Serilog.Extensions.Logging" Version="11.0.1" />
         <PackageReference Include="Serilog.Sinks.BrowserConsole" Version="11.0.0" />
         <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1041" />
-        <PackageReference Include="Soenneker.Quark.Gen.Tailwind" Version="11.0.400">
+        <PackageReference Include="Soenneker.Quark.Gen.Tailwind" Version="11.0.401">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
