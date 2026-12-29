@@ -12,22 +12,22 @@
 
     <ItemGroup>
 <PackageReference Include="Microsoft.AspNetCore.Components.Gateway" Version="11.0.1" PrivateAssets="all" />
-        <PackageReference Include="Soenneker.Quark.Gen.Lucide" Version="11.0.407">
+        <PackageReference Include="Soenneker.Quark.Gen.Lucide" Version="11.0.408">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="Soenneker.Quark.Gen.Tailwind.Manifest" Version="11.0.435">
+        <PackageReference Include="Soenneker.Quark.Gen.Tailwind.Manifest" Version="11.0.436">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
         <PackageReference Include="Serilog.Extensions.Logging" Version="11.0.1" />
         <PackageReference Include="Serilog.Sinks.BrowserConsole" Version="11.0.0" />
-        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1073" />
-        <PackageReference Include="Soenneker.Quark.Gen.Tailwind" Version="11.0.444">
+        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1074" />
+        <PackageReference Include="Soenneker.Quark.Gen.Tailwind" Version="11.0.445">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="Soenneker.Quark.Suite" Version="11.0.1979" />
+        <PackageReference Include="Soenneker.Quark.Suite" Version="11.0.1980" />
     </ItemGroup>
 
     <ItemGroup>
